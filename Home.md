@@ -1,0 +1,3 @@
+Welcome to the CrinuxLive-Virtual-CPU wiki!
+
+Eventually once the CPU is done I will have documentation on every instruction in CASM! Eventually...
